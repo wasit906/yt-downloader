@@ -1,0 +1,208 @@
+/* General Container Styling */
+#yvd-container, #youtube-downloader {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: linear-gradient(145deg, #ffffff, #f9f9f9);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header Styling */
+#youtube-downloader h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input Styling */
+#youtube-links, #youtube-link {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+}
+
+#youtube-links:focus, #youtube-link:focus {
+    border-color: #007bff;
+    outline: none;
+    transform: scale(1.02);
+}
+
+/* Button Styling */
+button, .button {
+    background: linear-gradient(145deg, #007bff, #0056b3);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover, .button:hover {
+    transform: scale(1.05);
+    background: #0056b3;
+}
+
+#download-video {
+    display: none;
+    background: linear-gradient(145deg, #007bff, #0056b3);
+}
+
+/* Video Details Section */
+#video-details, #transcript-result {
+    padding: 15px;
+    margin-top: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    white-space: pre-wrap;
+    font-size: 14px;
+}
+
+/* Dropdown Styling */
+select {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 15px;
+    background: #fff;
+    transition: 0.3s ease-in-out;
+}
+
+select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Dropdown Section for "Video" and "Audio" Types */
+#type, #format, #quality {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 15px;
+    background: #fff;
+    transition: 0.3s ease-in-out;
+}
+
+#type:focus, #format:focus, #quality:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Checkboxes for Subtitles and Transcript */
+input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+label input[type="checkbox"] {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+label {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Transcript Section */
+#transcript-generator {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#transcript-generator h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#transcript-generator input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+#transcript-result {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #eef;
+    border: 1px solid #99f;
+    border-radius: 4px;
+}
+
+/* Video Thumbnail */
+.video-detail {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.video-detail img {
+    width: 80px;
+    height: 60px;
+    margin-right: 15px;
+    border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #yvd-container, #youtube-downloader {
+        padding: 15px;
+        box-shadow: none;
+    }
+
+    #youtube-downloader textarea, #youtube-link {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button, .button {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+    #type, #format, #quality {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    #video-details, #transcript-result {
+        font-size: 13px;
+    }
+}
+
+#results {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
